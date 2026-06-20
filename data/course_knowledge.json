@@ -1,0 +1,61 @@
+{
+  "nombre_curso": "Curso de SolidWorks",
+  "descripcion": "Curso práctico para aprender SolidWorks desde cero.",
+  "modalidad": "",
+  "ubicacion": "",
+  "duracion": "",
+  "fecha_inicio": "",
+  "horarios": "",
+  "precio": "",
+  "formas_pago": "",
+  "incluye": [
+    "",
+    "",
+    ""
+  ],
+  "temario": [
+    "Introducción a SolidWorks",
+    "Interfaz y herramientas básicas",
+    "Croquis 2D",
+    "Modelado 3D",
+    "Operaciones básicas",
+    "Ensambles",
+    "Planos técnicos",
+    "Proyecto final"
+  ],
+  "requisitos": [
+    "",
+    ""
+  ],
+  "nivel": "Principiante",
+  "certificado": "",
+  "software": "",
+  "contacto_humano": "",
+  "politicas": {
+    "reembolsos": "",
+    "cancelaciones": "",
+    "cupo_limitado": ""
+  },
+  "preguntas_frecuentes": [
+    {
+      "pregunta": "¿Necesito saber SolidWorks antes?",
+      "respuesta": ""
+    },
+    {
+      "pregunta": "¿El curso es presencial o en línea?",
+      "respuesta": ""
+    },
+    {
+      "pregunta": "¿Cuánto cuesta?",
+      "respuesta": ""
+    },
+    {
+      "pregunta": "¿Incluye certificado?",
+      "respuesta": ""
+    },
+    {
+      "pregunta": "¿Qué necesito para tomar el curso?",
+      "respuesta": ""
+    }
+  ]
+}
