@@ -1,61 +1,254 @@
 {
-  "nombre_curso": "Curso de SolidWorks",
-  "descripcion": "Curso práctico para aprender SolidWorks desde cero.",
-  "modalidad": "",
-  "ubicacion": "",
-  "duracion": "",
-  "fecha_inicio": "",
-  "horarios": "",
-  "precio": "",
-  "formas_pago": "",
-  "incluye": [
-    "",
-    "",
-    ""
-  ],
-  "temario": [
-    "Introducción a SolidWorks",
-    "Interfaz y herramientas básicas",
-    "Croquis 2D",
-    "Modelado 3D",
-    "Operaciones básicas",
-    "Ensambles",
-    "Planos técnicos",
-    "Proyecto final"
-  ],
-  "requisitos": [
-    "",
-    ""
-  ],
-  "nivel": "Principiante",
-  "certificado": "",
-  "software": "",
-  "contacto_humano": "",
-  "politicas": {
-    "reembolsos": "",
-    "cancelaciones": "",
-    "cupo_limitado": ""
+  "tipo_base_conocimiento": "producto_unico",
+  "version": "paquete_planos_solidworks_v1",
+  "ultima_actualizacion": "2026-06-21",
+  "fuentes_oficiales": {
+    "pagina_producto": "https://diegogaona117.github.io/Paquete-de-ejercicios-en-pdf-ars/",
+    "checkout_hotmart": "https://pay.hotmart.com/P102008003G?off=o9ma7ahc&bid=1782064580113"
+  },
+  "alcance_asistente": {
+    "producto_principal": "Paquete de 77 planos técnicos industriales en PDF + 77 videos tutoriales paso a paso de SolidWorks",
+    "debe_responder_solo_sobre": [
+      "contenido del paquete",
+      "precio visible del paquete",
+      "garantía del paquete",
+      "compra por Hotmart",
+      "acceso después de la compra",
+      "compatibilidad con versiones de SolidWorks indicada en la página",
+      "bonos incluidos",
+      "actualizaciones del paquete",
+      "idioma de los videos",
+      "uso del paquete para práctica y portafolio",
+      "no hay asesiorias personales, solo es el paquete con videos",
+      "especificaciones del equipo minimo para solidworks: tener win 10 en adelante y 8gb de ram",
+      "no incluye instalador, solo es el paquete con videos, no incluye nada mas",
+      "no incluye certificado ni preparacion para certificarse",
+      "cualquier cosa que pregunten que no sea referente al paquete y no esté en esta informacion no se incluye"
+    ],
+    "no_debe_responder_sobre": [
+      "curso de SolidWorks CSWA",
+      "certificación CSWA",
+      "pago del examen CSWA",
+      "horarios de clases",
+      "inscripciones a cursos",
+      "duración de cursos",
+      "clases en vivo",
+      "asesorías personalizadas",
+      "instalación de SolidWorks",
+      "licencias de SolidWorks",
+      "soporte técnico avanzado",
+      "modelado paso a paso de piezas fuera del paquete",
+      "otros programas o temas ajenos al paquete"
+    ],
+    "respuesta_para_temas_fuera_de_alcance": "Por ahora solo puedo ayudarte con información del paquete planos SolidWorks.",
+    "respuesta_si_falta_un_dato": "no incluye ese servicio"
+  },
+  "producto": {
+    "nombre_principal": "Paquete de 77 planos técnicos industriales en PDF + 77 videos tutoriales paso a paso",
+    "nombre_visible_pagina": "Domina SolidWorks y arma tu portafolio sin perder horas buscando tutoriales",
+    "nombre_checkout": "77 Planos en PDF, + 77 Videos Tutoriales paso a paso HD + Garantía de reembolso",
+    "creador": "Diego Gaona",
+    "descripcion_corta": "Paquete de práctica intensiva para practicar SolidWorks con planos técnicos industriales en PDF y videos tutoriales paso a paso en español.",
+    "que_es": [
+      "Un paquete de práctica intensiva.",
+      "Incluye 77 planos técnicos industriales en PDF interactivo.",
+      "Incluye 77 videos tutoriales explicados paso a paso.",
+      "Cada plano incluye su respectivo video tutorial.",
+      "Los planos van desde piezas simples hasta diseños industriales complejos."
+    ],
+    "para_que_sirve": [
+      "Practicar lectura de documentación técnica real.",
+      "Ganar velocidad modelando piezas en SolidWorks.",
+      "Seguir una ruta directa y estructurada de práctica.",
+      "Crear piezas para portafolio profesional.",
+      "Evitar perder tiempo buscando ejercicios sueltos o planos borrosos en internet."
+    ],
+    "publico_recomendado": [
+      "Estudiantes de ingeniería.",
+      "Estudiantes de diseño industrial.",
+      "Autodidactas.",
+      "Técnicos.",
+      "Usuarios que ya conocen herramientas básicas de SolidWorks y quieren avanzar.",
+      "Personas que quieren construir un portafolio de modelado industrial."
+    ],
+    "contenido_incluido": {
+      "planos_pdf": 77,
+      "videos_tutoriales": 77,
+      "idioma_videos": "Español",
+      "calidad_videos": "HD según el nombre visible del checkout",
+      "descripcion_archivos": "77 archivos PDF de planos técnicos profesionales con enlaces directos para acceder al video tutorial de cada pieza.",
+      "caracteristicas_planos": [
+        "Planos técnicos profesionales.",
+        "Medidas y especificaciones completas.",
+        "Piezas simples y diseños complejos industriales.",
+        "Planos en PDF interactivo."
+      ],
+      "temas_practica": [
+        "Modelado de piezas mecánicas individuales desde básico a avanzado.",
+        "Interpretación de planos técnicos profesionales.",
+        "Técnicas y herramientas usadas en la industria real.",
+        "Progresión estructurada desde piezas simples hasta piezas complejas.",
+        "Redondeos.",
+        "Chaflanes.",
+        "Cortes complejos.",
+        "Barridos.",
+        "Simetrías.",
+        "Matrices."
+      ]
+    },
+    "bonos": [
+      {
+        "nombre": "200 Planos de Ejercicios Extra",
+        "descripcion": "Segundo paquete en PDF con 200 piezas adicionales de distintos niveles para seguir practicando."
+      },
+      {
+        "nombre": "Actualizaciones de por vida",
+        "descripcion": "Acceso gratuito y de por vida a los nuevos planos y videos que se agreguen al paquete."
+      }
+    ],
+    "resumen_pedido": [
+      "77 planos industriales en PDF.",
+      "77 videos tutoriales paso a paso.",
+      "Bono de 200 ejercicios adicionales.",
+      "Actualizaciones gratis de por vida.",
+      "Pago único.",
+      "Descarga inmediata."
+    ],
+    "precio": {
+      "precio_visible_mxn": 149,
+      "precio_regular_visible_mxn": 299,
+      "moneda_pagina": "MXN",
+      "nota": "El precio final se confirma en la página de pago de Hotmart antes de comprar.",
+      "precio_checkout_detectado": {
+        "vista_detectada": "Checkout internacional mostrado en inglés",
+        "precio_mostrado": "$9.00",
+        "total_mostrado": "$9.00",
+        "nota": "El checkout puede mostrar precio, impuestos y moneda según el país del comprador. No inventar precios de otros países."
+      }
+    },
+    "precios_internacionales": {
+      "regla": "No inventar precios por país ni conversiones a otras monedas.",
+      "respuesta_recomendada": "El precio visible en la página es de 149 MXN. Si compras desde otro país, el precio final, impuestos y conversión se confirman directamente en Hotmart antes de pagar."
+    },
+    "garantia": {
+      "dias": 7,
+      "descripcion": "Garantía de devolución de 7 días.",
+      "detalle": "Si el contenido no cumple las expectativas, el cliente puede solicitar el reembolso dentro de los primeros 7 días después de la compra."
+    },
+    "compra_y_acceso": {
+      "plataforma_pago": "Hotmart",
+      "link_checkout": "https://pay.hotmart.com/P102008003G?off=o9ma7ahc&bid=1782064580113",
+      "proceso": [
+        "El usuario compra a través de Hotmart.",
+        "Después de completar el pago, recibe un correo electrónico.",
+        "El correo contiene instrucciones para crear su cuenta y acceder al contenido.",
+        "El acceso es inmediato según la información visible de la página."
+      ],
+      "datos_checkout_detectados": [
+        "Correo electrónico.",
+        "Confirmación de correo.",
+        "Nombre completo.",
+        "Teléfono.",
+        "Dirección.",
+        "Código postal.",
+        "Estado, cuando aplica por país."
+      ],
+      "metodos_pago_checkout_detectados": [
+        "Tarjeta.",
+        "PayPal.",
+        "Opciones Pay Later / Pay Over Time en la vista detectada."
+      ]
+    },
+    "compatibilidad": {
+      "solidworks": "La página indica que funciona con versiones antiguas y recientes de SolidWorks, incluyendo SolidWorks 2018, 2020 y 2025.",
+      "razon": "El paquete enseña modelado profesional y lectura de planos, habilidades que la página describe como universales.",
+      "nota": "No prometer compatibilidad con otros programas si no está confirmada."
+    },
+    "limitaciones_y_no_promesas": [
+      "No garantiza empleo.",
+      "No garantiza dominar SolidWorks en un tiempo específico.",
+      "No garantiza certificación.",
+      "No incluye curso CSWA salvo que el equipo lo confirme.",
+      "No confirma asesoría personalizada.",
+      "No confirma licencia de SolidWorks.",
+      "No confirma instalación de SolidWorks.",
+      "No aceptar pagos directamente fuera de Hotmart."
+    ]
   },
   "preguntas_frecuentes": [
     {
-      "pregunta": "¿Necesito saber SolidWorks antes?",
-      "respuesta": ""
-    },
-    {
-      "pregunta": "¿El curso es presencial o en línea?",
-      "respuesta": ""
+      "pregunta": "¿Qué incluye el paquete?",
+      "respuesta": "Incluye 77 planos técnicos industriales en PDF, 77 videos tutoriales paso a paso, bono de 200 ejercicios adicionales y actualizaciones gratis de por vida."
     },
     {
       "pregunta": "¿Cuánto cuesta?",
-      "respuesta": ""
+      "respuesta": "El precio visible en la página es de 149 MXN, con precio regular visible de 299 MXN. El precio final se confirma en Hotmart antes de comprar."
+    },
+    {
+      "pregunta": "¿Cuánto cuesta en otro país?",
+      "respuesta": "El precio visible en la página es de 149 MXN. Si compras desde otro país, el precio final, impuestos y conversión se confirman directamente en Hotmart antes de pagar."
+    },
+    {
+      "pregunta": "¿Tiene garantía?",
+      "respuesta": "Sí. La página indica garantía de devolución de 7 días."
+    },
+    {
+      "pregunta": "¿Cómo recibo el producto después de comprar?",
+      "respuesta": "La compra se realiza por Hotmart. Después del pago, recibes un correo con instrucciones para crear tu cuenta y acceder al contenido."
+    },
+    {
+      "pregunta": "¿Cada plano incluye video?",
+      "respuesta": "Sí. Cada uno de los 77 planos incluye su video tutorial paso a paso en español."
+    },
+    {
+      "pregunta": "¿Los videos están en español?",
+      "respuesta": "Sí. Todos los videos están en español."
+    },
+    {
+      "pregunta": "¿Funciona con SolidWorks 2018, 2020 o 2025?",
+      "respuesta": "Sí. La página indica que funciona con versiones antiguas y recientes, incluyendo SolidWorks 2018, 2020 y 2025."
+    },
+    {
+      "pregunta": "¿Sirve para principiantes?",
+      "respuesta": "El paquete tiene una progresión desde piezas simples hasta diseños más complejos. Es útil si quieres practicar con una ruta estructurada."
     },
     {
       "pregunta": "¿Incluye certificado?",
-      "respuesta": ""
+      "respuesta": "Ese dato necesito confirmarlo con el equipo."
     },
     {
-      "pregunta": "¿Qué necesito para tomar el curso?",
-      "respuesta": ""
+      "pregunta": "¿Incluye licencia de SolidWorks?",
+      "respuesta": "Ese dato necesito confirmarlo con el equipo."
+    },
+    {
+      "pregunta": "¿Es el curso CSWA?",
+      "respuesta": "No. Este asistente solo da información del paquete de 77 planos y 77 videos de SolidWorks."
+    },
+    {
+      "pregunta": "¿Me enseñas a modelar una pieza?",
+      "respuesta": "Por ahora solo puedo ayudarte con información del paquete de 77 planos y 77 videos de SolidWorks."
+    },
+    {
+      "pregunta": "¿Cómo instalo SolidWorks?",
+      "respuesta": "Por ahora solo puedo ayudarte con información del paquete de 77 planos y 77 videos de SolidWorks."
     }
-  ]
+  ],
+    "no_incluye": [
+    "No incluye certificado.",
+    "No incluye certificación oficial.",
+    "No incluye preparación para examen de certificación.",
+    "No incluye pago de examen CSWA.",
+    "No incluye licencia de SolidWorks.",
+    "No incluye instalador de SolidWorks.",
+    "No incluye el programa SolidWorks.",
+    "No incluye asesoría personalizada confirmada.",
+    "No incluye clases en vivo confirmadas."
+  ],
+  
+  "respuestas_base": {
+    "fuera_de_alcance": "Por ahora solo puedo ayudarte con información del paquete de 77 planos y 77 videos de SolidWorks.",
+    "dato_no_confirmado": "Ese dato necesito confirmarlo con el equipo.",
+    "compra_sin_link": "La compra se realiza por Hotmart. Para continuar, compárteme tu nombre y medio de contacto para darte seguimiento.",
+    "compra_con_link": "La compra se realiza por Hotmart. Puedes revisar el precio final y completar la compra en el enlace oficial de pago."
+  }
 }
